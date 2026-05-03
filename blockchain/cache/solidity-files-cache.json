@@ -1,0 +1,40 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\deeksha v\\OneDrive\\Desktop\\bt-project\\blockchain\\contracts\\Identity.sol": {
+      "lastModificationDate": 1777648913022,
+      "contentHash": "cd7d424a915d7718898412c745198f5e",
+      "sourceName": "contracts/Identity.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "Identity"
+      ]
+    }
+  }
+}
